@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 function Hero() {
   return (
     <section id="hero" 
@@ -26,8 +27,8 @@ function Hero() {
 
 >Protegemos lo que mas valoras con compormiso real, etica y excelencia profesional. 
 Más de 30 años brindando soluciones legales en derecho civil, penal y laboral.</h4>
-        <a href="/components/Servicios" className="btn btn-light btn-lg mt-3">
-        Servicios</a>
+        <Link to="/components/Servicios" className="btn btn-light btn-lg mt-3">
+        Servicios</Link>
       </div>
     </section>
   );
